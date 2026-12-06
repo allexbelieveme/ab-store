@@ -11,7 +11,7 @@
 
   var STORE_ID = 'ru.ab.store';
   var KINDS = { phone: 'Телефон', tablet: 'Планшет', tv: 'Телевизор' };
-  // Windows-версии — не в каталоге магазина, а в своих репозиториях на GitHub
+  // Ссылки на Windows-сборки, которые ещё не описаны в каталоге
   var EXTRA = {
     'ru.abvpn.app': [{ label: 'Для Windows', url: 'https://github.com/allexbelieveme/ab-vpn-releases/releases/latest/download/ab.VPN.exe' }],
     'ru.myiptv.tv': [{ label: 'Для Windows', url: 'https://github.com/allexbelieveme/myiptv/raw/main/ab.TV.exe' }],
@@ -61,6 +61,12 @@
   }
   function app(id) { return (catalog.apps || []).filter(function (a) { return a.id === id; })[0]; }
   function latest(a) { return (a.versions || []).slice().sort(function (x, y) { return y.code - x.code; })[0]; }
+  function platforms(a, v) {
+    var windows = v && v.windows;
+    var windowsLabel = '';
+    if (windows || EXTRA[a.id]) windowsLabel = windows && windows.arch === 'x64' ? 'Windows x64' : 'Windows';
+    return [kinds(a.devices), windowsLabel].filter(Boolean).join(' · ');
+  }
 
   function tile(a, big) {
     return '<div class="tile' + (big ? ' big' : '') + '"><span>' + esc(a.mark || a.name.replace(/^ab\./, '').slice(0, 3)) + '<span class="dot">.</span></span></div>';
@@ -81,7 +87,9 @@
         (b.size ? ' <span style="font-weight:600;opacity:.75">' + fmtSize(b.size) + '</span>' : '') + '</a>';
     });
     if (!opts.noExtra && v && v.windows) {
-      out += '<a class="btn ghost" href="' + esc(v.windows.url) + '" download>' + ICON_DL + 'Для Windows</a>';
+      var winLabel = v.windows.arch === 'x64' ? 'Скачать для Windows x64' : 'Для Windows';
+      out += '<a class="btn' + (builds.length ? ' ghost' : '') + '" href="' + esc(v.windows.url) + '" download>' + ICON_DL + winLabel +
+        (v.windows.size ? ' <span style="font-weight:600;opacity:.75">' + fmtSize(v.windows.size) + '</span>' : '') + '</a>';
     }
     if (!opts.noExtra) (EXTRA[a.id] || []).forEach(function (x) {
       out += '<a class="btn ghost" href="' + esc(x.url) + '">' + ICON_DL + esc(x.label) + '</a>';
@@ -134,7 +142,7 @@
         '<div class="app-tag">' + esc(a.tagline) + '</div></div></div>' +
         '<div class="pills"><span class="pill">' + esc(v ? v.name : '—') + '</span>' +
         (v && isNew(v) ? '<span class="pill new">Новое</span>' : '') +
-        '<span class="pill">' + esc(kinds(a.devices)) + ((EXTRA[a.id] || (v && v.windows)) ? ' · Windows' : '') + '</span></div>' +
+        '<span class="pill">' + esc(platforms(a, v)) + '</span></div>' +
         (v && v.notes ? '<p class="notes clamp">' + esc(v.notes) + '</p>' : '') +
         '<div class="spacer"></div>' +
         '<span class="btn ghost">' + (a.projectUrl ? 'Подробнее' : 'Подробнее и скачать') + '</span>' +
@@ -152,7 +160,7 @@
     var b = v && v.builds[0];
     var h = '<a class="back" href="#/">← Все приложения</a>' +
       '<div class="detail-head">' + tile(a, true) + '<div><h1>' + esc(a.name) + '<span class="dot">.</span></h1>' +
-      '<div class="pills"><span class="pill">' + esc(kinds(a.devices)) + ((EXTRA[a.id] || (v && v.windows)) ? ' · Windows' : '') + '</span>' +
+      '<div class="pills"><span class="pill">' + esc(platforms(a, v)) + '</span>' +
       (v ? '<span class="pill">Версия ' + esc(v.name) + ' · ' + esc(fmtDate(v.date)) + '</span>' : '') + '</div></div></div>' +
       '<div class="cols"><div>' +
       '<section class="card"><p style="margin:0 0 16px;color:var(--text3)">' + esc(ABOUT[a.id] || a.description || a.tagline) + '</p>' +
@@ -214,7 +222,7 @@
       step('Play Защита', 'Если появится «Play Protect hasn’t seen this app» — это значит лишь, что приложение не из Google Play. Нажмите «Сканировать» (Google проверит файл и запомнит) или «Подробнее → Установить без проверки».') +
       step('Ставьте остальное из магазина', 'В ab.Store — все приложения. Он сам понимает, телефон это, планшет или телевизор, и ставит подходящую сборку. Обновления приходят уведомлением, по Wi‑Fi ставятся сами.') +
       step('Телевизор или приставка', 'Проще всего — из ab.Store на телефоне: вкладка «Устройства» → «Добавить телевизор» (на ТВ включите «Отладку по сети»). Или скачайте APK на флешку и откройте на ТВ файловым менеджером.') +
-      step('Компьютер (Windows)', 'ab.VPN и ab.TV есть для Windows — кнопки «Для Windows» в карточках. Это один файл .exe, устанавливать не нужно.') +
+      step('Компьютер (Windows)', 'Скачайте сборку из карточки приложения. Для ab. ATC Sim откройте установщик и следуйте шагам на экране.') +
       '</div>' +
       '<div class="label">Дома и вне дома</div>' +
       '<section class="card note" style="max-width:820px"><p class="notes">Дома этот же сайт открывается с компьютера — по адресу компьютера и порту 8770 (например http://192.168.3.123:8770). Файлы тогда качаются прямо с него, за секунды. Вне дома сайт и файлы — из интернета (GitHub, запасной — GitVerse).</p></section>';
