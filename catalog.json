@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T03:30:17Z",
+  "updated": "2026-12-06T03:32:34Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -792,6 +792,31 @@
         "tv"
       ],
       "versions": [
+        {
+          "code": 141,
+          "name": "1.4.1",
+          "date": "2026-12-06",
+          "minSdk": 26,
+          "notes": "В каталоге появился раздел «Для Windows». В карточке ab. ATC Sim доступны описание, список изменений и ссылка на загрузку для ПК.",
+          "builds": [
+            {
+              "devices": [
+                "phone",
+                "tablet",
+                "tv"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.ab.store-141/ab.Store-1.4.1.apk",
+              "size": 1476828,
+              "sha256": "3739957cfca94654654f0fab760cc997de4ee25d702ad6eb48b4372882288a5e"
+            }
+          ]
+        },
         {
           "code": 140,
           "name": "1.4.0",
