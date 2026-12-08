@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T10:57:34Z",
+  "updated": "2026-12-08T11:02:15Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -922,6 +922,31 @@
         "tv"
       ],
       "versions": [
+        {
+          "code": 142,
+          "name": "1.4.2",
+          "date": "2026-12-08",
+          "minSdk": 26,
+          "notes": "Внизу списка приложений появились локальный и глобальный адреса сайта. У обеих ссылок есть кнопки «Открыть» и «Копировать».",
+          "builds": [
+            {
+              "devices": [
+                "phone",
+                "tablet",
+                "tv"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.ab.store-142/ab.Store-1.4.2.apk",
+              "size": 1480356,
+              "sha256": "93e137250224636007ca96a621ede8efcb8f0f5cd4c344952f815a1d666183e4"
+            }
+          ]
+        },
         {
           "code": 141,
           "name": "1.4.1",
