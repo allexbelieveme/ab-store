@@ -190,9 +190,22 @@ a.app:hover { transform: translateY(-2px); }
 .note { border-left: 3px solid var(--accent); }
 
 .foot {
-  display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: center;
+  width: min(100%, 1180px); margin: 0 auto;
   padding: 18px 20px calc(18px + env(safe-area-inset-bottom)); color: var(--text2); font-size: 13px;
 }
+.foot-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: center; margin-top: 16px; }
+.site-addresses { padding: 16px; background: var(--surface); border: 1px solid var(--outline); border-radius: 20px; }
+.site-addresses h2 { margin: 0 0 12px; font-size: 18px; color: var(--text); }
+.site-address-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.site-address { padding: 12px; background: var(--surface2); border-radius: 12px; }
+.site-address-label { color: var(--text2); font-weight: 600; }
+.site-address-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 4px; }
+.site-address-actions a {
+  flex: 1 1 160px; min-width: 0; color: var(--text); overflow-wrap: anywhere; text-underline-offset: 3px;
+}
+.site-address-actions .btn { flex: none; }
+.site-copy-status { margin: 8px 0 0; }
+.site-copy-status:empty { display: none; }
 
 /* ---------- планшет ---------- */
 @media (max-width: 1000px) {
@@ -207,6 +220,8 @@ a.app:hover { transform: translateY(-2px); }
   .nav { order: 3; flex-basis: 100%; overflow-x: auto; scrollbar-width: none; }
   .nav a { padding: 8px 12px; font-size: 14px; white-space: nowrap; }
   main { padding: 18px 14px 32px; }
+  .foot { padding-inline: 14px; }
+  .site-address-grid { grid-template-columns: 1fr; }
   .lead { font-size: 16px; }
   .grid { grid-template-columns: 1fr; gap: 12px; }
   .hero { grid-template-columns: 1fr; padding: 18px; gap: 14px; }

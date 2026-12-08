@@ -37,8 +37,30 @@
   </main>
 
   <footer class="foot">
-    <span id="where"></span>
-    <span id="updated"></span>
+    <section class="site-addresses" aria-labelledby="site-addresses-title">
+      <h2 id="site-addresses-title">Сайт приложений</h2>
+      <div class="site-address-grid">
+        <div class="site-address">
+          <span class="site-address-label">Локальный адрес</span>
+          <div class="site-address-actions">
+            <a id="local-site" href="http://192.168.3.123:8770/">http://192.168.3.123:8770/</a>
+            <button class="btn ghost small" type="button" data-copy-address="local-site" aria-label="Копировать локальный адрес">Копировать</button>
+          </div>
+        </div>
+        <div class="site-address">
+          <span class="site-address-label">Глобальный адрес</span>
+          <div class="site-address-actions">
+            <a id="global-site" href="https://allexbelieveme.github.io/">https://allexbelieveme.github.io/</a>
+            <button class="btn ghost small" type="button" data-copy-address="global-site" aria-label="Копировать глобальный адрес">Копировать</button>
+          </div>
+        </div>
+      </div>
+      <p class="site-copy-status" id="site-copy-status" role="status"></p>
+    </section>
+    <div class="foot-meta">
+      <span id="where"></span>
+      <span id="updated"></span>
+    </div>
   </footer>
 
   <dialog id="qr" class="qr-dialog">

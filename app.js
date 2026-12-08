@@ -253,6 +253,30 @@
     d.showModal();
   });
 
+  var copyStatus = document.getElementById('site-copy-status');
+  document.querySelectorAll('[data-copy-address]').forEach(function (button) {
+    button.addEventListener('click', async function () {
+      var link = document.getElementById(button.dataset.copyAddress);
+      var copied = false;
+      if (navigator.clipboard) {
+        try {
+          await navigator.clipboard.writeText(link.href);
+          copied = true;
+        } catch (_) { /* Локальный сайт и браузеры с ограниченным доступом используют выделение текста. */ }
+      }
+      if (!copied) {
+        var selection = window.getSelection();
+        var range = document.createRange();
+        range.selectNodeContents(link);
+        selection.removeAllRanges();
+        selection.addRange(range);
+        try { copied = document.execCommand('copy'); } catch (_) { /* Оставляем ссылку выделенной. */ }
+        if (copied) selection.removeAllRanges();
+      }
+      copyStatus.textContent = copied ? 'Скопировано: ' + link.href : 'Адрес выделен. Скопируйте его вручную.';
+    });
+  });
+
   document.getElementById('theme').addEventListener('click', function () {
     var t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
     document.documentElement.dataset.theme = t;
