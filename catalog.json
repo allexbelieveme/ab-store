@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T08:46:16Z",
+  "updated": "2026-12-13T08:47:37Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -1275,7 +1275,10 @@
               ],
               "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.ab.atcsim.tablet-4/ab._ATC_Sim_Tablet-2.0.1-tablet.apk",
               "size": 227566209,
-              "sha256": "216a99390df01c794e1931d89d1aef38a5a71b9ced86e6f6e3e51e32c380ccbe"
+              "sha256": "216a99390df01c794e1931d89d1aef38a5a71b9ced86e6f6e3e51e32c380ccbe",
+              "mirrors": [
+                "https://gitverse.ru/alexbelieveme/ab-store/releases/download/ru.ab.atcsim.tablet-4/ab._ATC_Sim_Tablet-2.0.1-tablet.apk"
+              ]
             }
           ]
         },
