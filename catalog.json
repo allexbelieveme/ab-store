@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T07:34:45Z",
+  "updated": "2026-12-13T07:51:24Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -1258,6 +1258,30 @@
         "tablet"
       ],
       "versions": [
+        {
+          "code": 2,
+          "name": "1.1.0",
+          "date": "2026-12-13",
+          "minSdk": 26,
+          "notes": "Курс на радаре с подтверждением и шагом 1°, быстрые команды удержанием, три темы, крупные формуляры и расположение панели под любую руку. Схемы STAR и SID, варианты захода, высота над точкой, отложенное спрямление и ожидание. Погода, местное время, сложность, повтор упражнения и запоминание настроек.",
+          "builds": [
+            {
+              "devices": [
+                "tablet"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.ab.atcsim.tablet-2/ab._ATC_Sim_Tablet-1.1.0-tablet.apk",
+              "size": 42273870,
+              "sha256": "68a0540c313715c782c388ca94335d8594a78678bf492752d77ccae8c5861441",
+              "mirrors": [
+                "https://gitverse.ru/alexbelieveme/ab-store/releases/download/ru.ab.atcsim.tablet-2/ab._ATC_Sim_Tablet-1.1.0-tablet.apk"
+              ]
+            }
+          ]
+        },
         {
           "code": 1,
           "name": "1.0.0",
