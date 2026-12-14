@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T08:47:37Z",
+  "updated": "2026-12-14T07:08:47Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -1324,6 +1324,41 @@
               "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.ab.atcsim.tablet-1/ab._ATC_Sim_Tablet-1.0.0-tablet.apk",
               "size": 42265503,
               "sha256": "01b9c4982ec02d00c2f355200f962e254c1d6bec4183f966b4bceedfe548c785"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ru.abvpn.watch",
+      "name": "VPN Watch",
+      "mark": "VPN",
+      "tagline": "VPN для часов с Wear OS",
+      "description": "Автономный клиент ab.VPN для часов с Wear OS 3 и новее. Поддерживает ссылки на серверы, подписки и выбор приложений для VPN.",
+      "devices": [
+        "watch"
+      ],
+      "versions": [
+        {
+          "code": 2,
+          "name": "0.1.1",
+          "date": "2026-12-14",
+          "minSdk": 30,
+          "notes": "Первая тестовая версия VPN Watch для Wear OS 3+. Импорт серверов и подписок, выбор приложений для VPN. Подключение требует системного разрешения VPN на часах.",
+          "builds": [
+            {
+              "devices": [
+                "watch"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.watch-2/VPN_Watch-0.1.1.apk",
+              "size": 102665651,
+              "sha256": "b7d6ab20c5b76cf4bb418d677f5adab38be87dacc6073339c27eafc32c7e3dcf"
             }
           ]
         }
