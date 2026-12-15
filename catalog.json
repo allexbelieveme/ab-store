@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T07:50:12Z",
+  "updated": "2026-12-15T08:11:11Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -13,6 +13,30 @@
         "tablet"
       ],
       "versions": [
+        {
+          "code": 127,
+          "name": "1.2.7",
+          "date": "2026-12-15",
+          "minSdk": 26,
+          "notes": "Обновили sing-box и Xray. Улучшили поддержку Hysteria2, gRPC, WebSocket и mKCP, импорт ссылок SOCKS5 и конфигураций sing-box. Если первый адрес проверки недоступен, приложение проверит соединение по резервному адресу.",
+          "builds": [
+            {
+              "devices": [
+                "phone",
+                "tablet"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.app-127/ab.VPN-1.2.7.apk",
+              "size": 106029528,
+              "sha256": "001f41893c8a578ecf0124c715c5992cbedb8d642f74998e75f6443e5cc29d9b"
+            }
+          ]
+        },
         {
           "code": 125,
           "name": "1.2.5",
@@ -1378,6 +1402,29 @@
         "watch"
       ],
       "versions": [
+        {
+          "code": 3,
+          "name": "0.1.2",
+          "date": "2026-12-15",
+          "minSdk": 30,
+          "notes": "Добавили кнопку «Проверить VPN». Обновили sing-box и Xray, улучшили поддержку Hysteria2, gRPC, WebSocket и mKCP, импорт SOCKS5 и конфигураций sing-box. Тестовая версия для Wear OS 3 и новее. Для подключения нужно системное разрешение VPN на часах.",
+          "builds": [
+            {
+              "devices": [
+                "watch"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.watch-3/VPN_Watch-0.1.2.apk",
+              "size": 106788147,
+              "sha256": "36ca93010622ab50b8397e8519012fed5e81e167f833b61f74708699ef836e2e"
+            }
+          ]
+        },
         {
           "code": 2,
           "name": "0.1.1",
