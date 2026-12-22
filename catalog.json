@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T03:06:39Z",
+  "updated": "2026-12-22T03:26:51Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -13,6 +13,30 @@
         "tablet"
       ],
       "versions": [
+        {
+          "code": 129,
+          "name": "1.2.9",
+          "date": "2026-12-22",
+          "minSdk": 26,
+          "notes": "Удерживайте сервер, чтобы добавить его в избранное. Отмеченные серверы всегда сверху. Повторное удержание снимает звезду, короткое нажатие по-прежнему выбирает сервер. Остальные действия доступны по кнопке «⋮».",
+          "builds": [
+            {
+              "devices": [
+                "phone",
+                "tablet"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.app-129/ab.VPN-1.2.9.apk",
+              "size": 106145672,
+              "sha256": "1059648557bb2fec294624053d2fd8b49bf6ce8fa1c0c13c37c168b80a0b7002"
+            }
+          ]
+        },
         {
           "code": 128,
           "name": "1.2.8",
@@ -2024,6 +2048,29 @@
         "watch"
       ],
       "versions": [
+        {
+          "code": 5,
+          "name": "0.1.4",
+          "date": "2026-12-22",
+          "minSdk": 30,
+          "notes": "Удерживайте сервер, чтобы добавить его в избранное. Отмеченные серверы всегда сверху. Повторное удержание снимает звезду, короткое нажатие по-прежнему выбирает сервер. Тестовая версия для Wear OS 3 и новее.",
+          "builds": [
+            {
+              "devices": [
+                "watch"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.watch-5/VPN_Watch-0.1.4.apk",
+              "size": 106905923,
+              "sha256": "2a4fe89488e77ce04f6bfc1831e167fabef42c82921b521d1c473affd2737388"
+            }
+          ]
+        },
         {
           "code": 4,
           "name": "0.1.3",
