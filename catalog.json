@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-22T09:28:47Z",
+  "updated": "2026-12-23T11:30:08Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -13,6 +13,30 @@
         "tablet"
       ],
       "versions": [
+        {
+          "code": 130,
+          "name": "1.2.10",
+          "date": "2026-12-23",
+          "minSdk": 26,
+          "notes": "Главный экран показывает внешний IP через VPN. В меню подписки можно перенести её в начало, поднять или опустить на одну позицию. Порядок сохраняется на устройстве. Внешний IP также виден в виджете и уведомлении.",
+          "builds": [
+            {
+              "devices": [
+                "phone",
+                "tablet"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.app-130/ab.VPN-1.2.10.apk",
+              "size": 106179092,
+              "sha256": "959e4936b63128185f9bb2d23c1e12a5e478765b8da8065a6ea34ebb26f4e0bd"
+            }
+          ]
+        },
         {
           "code": 129,
           "name": "1.2.9",
@@ -2087,6 +2111,29 @@
         "watch"
       ],
       "versions": [
+        {
+          "code": 6,
+          "name": "0.1.5",
+          "date": "2026-12-23",
+          "minSdk": 30,
+          "notes": "Главный экран показывает внешний IP через VPN. Чтобы изменить порядок подписок, откройте «Подписки» → «Порядок подписок». Тестовая версия для Wear OS 3 и новее.",
+          "builds": [
+            {
+              "devices": [
+                "watch"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.watch-6/VPN_Watch-0.1.5.apk",
+              "size": 106948827,
+              "sha256": "7e64900d4b5309021d9066a833309a03f4741691ed80e969187d3a04dde7f4c0"
+            }
+          ]
+        },
         {
           "code": 5,
           "name": "0.1.4",
