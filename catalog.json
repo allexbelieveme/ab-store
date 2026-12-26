@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T10:49:16Z",
+  "updated": "2026-12-26T08:10:36Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -10,9 +10,46 @@
       "description": "",
       "devices": [
         "phone",
-        "tablet"
+        "tablet",
+        "tv"
       ],
       "versions": [
+        {
+          "code": 132,
+          "name": "1.2.12",
+          "date": "2026-12-26",
+          "minSdk": 26,
+          "notes": "Добавлен интерфейс Android TV для телевизоров и приставок. Стрелки перемещают выделение, OK выбирает сервер, удержание OK добавляет его в избранное. На главной доступны управление VPN и проверка скорости. Добавлена подсказка о лимите устройств в подписке.",
+          "builds": [
+            {
+              "devices": [
+                "phone",
+                "tablet",
+                "tv"
+              ],
+              "abis": [
+                "arm64-v8a",
+                "armeabi-v7a",
+                "x86",
+                "x86_64"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.app-132/ab.VPN-1.2.12.apk",
+              "size": 106276520,
+              "sha256": "f6418cb7c9a4738be1b166f8896f1f50b7b59c81a974ff523e567fc0f5acd7c6"
+            },
+            {
+              "devices": [
+                "tv"
+              ],
+              "abis": [
+                "armeabi-v7a"
+              ],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/ru.abvpn.app-132/ab.VPN-1.2.12-tv-armv7.apk",
+              "size": 27097799,
+              "sha256": "73ddda87cd5fbdb7af14efd21723494b451f26842cf1ec1e9b31f4024c491ff3"
+            }
+          ]
+        },
         {
           "code": 131,
           "name": "1.2.11",
