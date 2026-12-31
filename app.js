@@ -91,7 +91,7 @@
       out += '<a class="btn' + (builds.length ? ' ghost' : '') + '" href="' + esc(v.windows.url) + '" download>' + ICON_DL + winLabel +
         (v.windows.size ? ' <span style="font-weight:600;opacity:.75">' + fmtSize(v.windows.size) + '</span>' : '') + '</a>';
     }
-    if (!opts.noExtra) (EXTRA[a.id] || []).forEach(function (x) {
+    if (!opts.noExtra && !(v && v.windows)) (EXTRA[a.id] || []).forEach(function (x) {
       out += '<a class="btn ghost" href="' + esc(x.url) + '">' + ICON_DL + esc(x.label) + '</a>';
     });
     if (opts.qr && builds[0]) {
