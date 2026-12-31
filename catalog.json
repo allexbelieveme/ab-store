@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T09:20:36Z",
+  "updated": "2026-12-31T04:34:39Z",
   "apps": [
     {
       "id": "ru.abvpn.app",
@@ -922,6 +922,19 @@
       "description": "Управляйте телефонами, планшетами, часами, телевизорами и приставками на Android с одного ПК. Открывайте экран устройства в отдельном окне, пользуйтесь пультом, передавайте файлы и обновляйте приложения из ab.Store. Можно проверить сеть, посмотреть журнал Android и передать выбранные подписки ab.VPN с ПК на устройства. Для подключения разрешите отладку на своём устройстве. Для работы нужны Windows 10 или 11 x64 и Microsoft Edge WebView2.",
       "devices": [],
       "versions": [
+        {
+          "code": 10005,
+          "name": "1.0.5",
+          "date": "2026-12-31",
+          "notes": "Обновлена Windows-сборка. Добавлен экспериментальный модуль звонков Flip6; полноценная проверка звонка ещё требуется.",
+          "builds": [],
+          "windows": {
+            "arch": "x64",
+            "url": "https://github.com/allexbelieveme/ab-store/releases/download/ab.control-10005/ab.Control.Windows.x64.Setup-1.0.5.exe",
+            "size": 15130631,
+            "sha256": "02a3d3e54d69fc69cc08668941c0d40d35fa837f94785f777b19dce8e1d2f083"
+          }
+        },
         {
           "name": "1.0.3",
           "date": "2026-12-27",
@@ -2998,6 +3011,82 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "dev.believeme.display",
+      "name": "ab.Display",
+      "mark": "DSP",
+      "tagline": "Второй экран Windows на Android TV",
+      "description": "Подключение телевизора или приставки как второго экрана по локальной сети. Передача изображения, курсора и отдельного звука. Для Windows распакуйте ZIP и выполните приложенные инструкции.",
+      "devices": [
+        "tv"
+      ],
+      "versions": [
+        {
+          "code": 6,
+          "name": "0.4.0",
+          "date": "2026-12-31",
+          "notes": "Передача отдельного звука с телевизионного экрана и автоматическая подстройка задержки видео. Для изолированного звука на Windows требуется отдельно настроить VB-CABLE.",
+          "builds": [
+            {
+              "devices": [
+                "tv"
+              ],
+              "abis": [],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/dev.believeme.display-6/ab.Display-0.4.0.apk",
+              "size": 33328,
+              "sha256": "c8e8304fed76962f2c706bfc3bdb40d4a6a9889b9b9a259e5bed90e8566515c7"
+            }
+          ],
+          "windows": {
+            "arch": "x64",
+            "url": "https://github.com/allexbelieveme/ab-store/releases/download/dev.believeme.display-6/ab.Display-0.4.0-win-x64.zip",
+            "size": 66233,
+            "sha256": "dc2ce9abece2646a02bfe9d40eed760e11c96b3410b7bce619e4f52a94c4f492"
+          },
+          "minSdk": 26
+        }
+      ]
+    },
+    {
+      "id": "home.polka.files.local",
+      "name": "Полка",
+      "mark": "POL",
+      "tagline": "Общая полка файлов в локальной сети",
+      "description": "Передача и просмотр файлов между компьютером, телефоном, планшетом и телевизором. Используйте в доверенной локальной сети.",
+      "devices": [
+        "phone",
+        "tablet",
+        "tv"
+      ],
+      "versions": [
+        {
+          "code": 5,
+          "name": "1.4",
+          "date": "2026-12-31",
+          "notes": "Актуальная сборка Полки 1.4 для Windows и Android.",
+          "builds": [
+            {
+              "devices": [
+                "phone",
+                "tablet",
+                "tv"
+              ],
+              "abis": [],
+              "url": "https://github.com/allexbelieveme/ab-store/releases/download/home.polka.files.local-5/Polka-1.4.apk",
+              "size": 395298,
+              "sha256": "881d41385ee2b0fbf0a7e47e41777239265c640bb7ee9eb348d1f98f60061c40"
+            }
+          ],
+          "windows": {
+            "arch": "x64",
+            "url": "https://github.com/allexbelieveme/ab-store/releases/download/home.polka.files.local-5/Polka-1.4-win-x64.exe",
+            "size": 8752128,
+            "sha256": "d1b091a51121e09355ac36aaa8718abc1e171cbe1925a8e3197989e0149056f2"
+          },
+          "minSdk": 24
         }
       ]
     }
